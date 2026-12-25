@@ -1,0 +1,302 @@
+{
+ "folders": [
+  {
+   "dir": "core_1_concurrency",
+   "key": "1",
+   "title": "Core 1: Concurrency"
+  },
+  {
+   "dir": "core_2_scheduling",
+   "key": "2",
+   "title": "Core 2: Scheduling"
+  },
+  {
+   "dir": "core_3_memory_pte",
+   "key": "3",
+   "title": "Core 3: Memory, Page Permissions"
+  },
+  {
+   "dir": "core_4_memory_fault",
+   "key": "4",
+   "title": "Core 4: Memory, Page Fault"
+  },
+  {
+   "dir": "core_5_files_bmap",
+   "key": "5",
+   "title": "Core 5: File System, Block Map"
+  },
+  {
+   "dir": "core_6_files_symlink",
+   "key": "6",
+   "title": "Core 6: File System, Symbolic Links"
+  },
+  {
+   "dir": "core_7_syscall",
+   "key": "7",
+   "title": "Core 7: System Calls"
+  },
+  {
+   "dir": "more_08_readers",
+   "key": "8",
+   "title": "More 8: Concurrency, Readers First"
+  },
+  {
+   "dir": "more_09_policies",
+   "key": "9",
+   "title": "More 9: Scheduling, Other Policies"
+  },
+  {
+   "dir": "more_10_memory",
+   "key": "10",
+   "title": "More 10: Memory, Other Loops over Pages"
+  },
+  {
+   "dir": "more_11_files",
+   "key": "11",
+   "title": "More 11: File System, Free the Blocks, Check the Target"
+  },
+  {
+   "dir": "more_12_syscall",
+   "key": "12",
+   "title": "More 12: System Calls, State in the Kernel"
+  },
+  {
+   "dir": "more_13_threads",
+   "key": "13",
+   "title": "More 13: Concurrency, Turns, Forks, the Banker"
+  },
+  {
+   "dir": "more_14_schedsim",
+   "key": "14",
+   "title": "More 14: Scheduling, Fill the Table"
+  },
+  {
+   "dir": "more_15_paging",
+   "key": "15",
+   "title": "More 15: Memory, Translation and Page Replacement"
+  },
+  {
+   "dir": "more_16_fd",
+   "key": "16",
+   "title": "More 16: File System, Bitmap and Descriptors"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "1.1",
+   "dir": "core_1_concurrency",
+   "file": "1_buffer_monitor",
+   "item": "2_condvar"
+  },
+  {
+   "id": "1.2",
+   "dir": "core_1_concurrency",
+   "file": "2_rwlock_writers",
+   "item": "3_writers"
+  },
+  {
+   "id": "1.3",
+   "dir": "core_1_concurrency",
+   "file": "3_buffer_sem",
+   "item": "2_buffer"
+  },
+  {
+   "id": "2.1",
+   "dir": "core_2_scheduling",
+   "file": "1_pick",
+   "item": "1_pick"
+  },
+  {
+   "id": "2.2",
+   "dir": "core_2_scheduling",
+   "file": "2_tick",
+   "item": "1_tick"
+  },
+  {
+   "id": "3.1",
+   "dir": "core_3_memory_pte",
+   "file": "1_mprotect",
+   "item": "4_mprotect"
+  },
+  {
+   "id": "4.1",
+   "dir": "core_4_memory_fault",
+   "file": "1_vmfault",
+   "item": "7_stack"
+  },
+  {
+   "id": "5.1",
+   "dir": "core_5_files_bmap",
+   "file": "1_bmap",
+   "item": "5_bmap"
+  },
+  {
+   "id": "6.1",
+   "dir": "core_6_files_symlink",
+   "file": "1_symlink",
+   "item": "8_symlink"
+  },
+  {
+   "id": "6.2",
+   "dir": "core_6_files_symlink",
+   "file": "2_open",
+   "item": "8_open"
+  },
+  {
+   "id": "7.1",
+   "dir": "core_7_syscall",
+   "file": "1_heapsize",
+   "item": "6_heapsize"
+  },
+  {
+   "id": "7.2",
+   "dir": "core_7_syscall",
+   "file": "2_getprocessesinfo",
+   "item": "6_getprocessesinfo"
+  },
+  {
+   "id": "8.1",
+   "dir": "more_08_readers",
+   "file": "1_rwlock_readers",
+   "item": "3_cond"
+  },
+  {
+   "id": "8.2",
+   "dir": "more_08_readers",
+   "file": "2_rwlock_readers_sem",
+   "item": "3_rwlock"
+  },
+  {
+   "id": "9.1",
+   "dir": "more_09_policies",
+   "file": "1_pick_rr",
+   "item": "1_rr"
+  },
+  {
+   "id": "9.2",
+   "dir": "more_09_policies",
+   "file": "2_pick_srtf",
+   "item": "1_srtf"
+  },
+  {
+   "id": "9.3",
+   "dir": "more_09_policies",
+   "file": "3_pick_lottery",
+   "item": "1_lottery"
+  },
+  {
+   "id": "9.4",
+   "dir": "more_09_policies",
+   "file": "4_tick_level3",
+   "item": "1_level3"
+  },
+  {
+   "id": "10.1",
+   "dir": "more_10_memory",
+   "file": "1_munprotect",
+   "item": "4_munprotect"
+  },
+  {
+   "id": "10.2",
+   "dir": "more_10_memory",
+   "file": "2_pgaccess",
+   "item": "4_pgaccess"
+  },
+  {
+   "id": "10.3",
+   "dir": "more_10_memory",
+   "file": "3_stack_window",
+   "item": "7_limits"
+  },
+  {
+   "id": "11.1",
+   "dir": "more_11_files",
+   "file": "1_itrunc",
+   "item": "5_itrunc"
+  },
+  {
+   "id": "11.2",
+   "dir": "more_11_files",
+   "file": "2_symlink_existing",
+   "item": "8_existing"
+  },
+  {
+   "id": "12.1",
+   "dir": "more_12_syscall",
+   "file": "1_seed",
+   "item": "6_seed"
+  },
+  {
+   "id": "12.2",
+   "dir": "more_12_syscall",
+   "file": "2_descendants",
+   "item": "6_descendants"
+  },
+  {
+   "id": "13.1",
+   "dir": "more_13_threads",
+   "file": "1_turns_cv",
+   "item": "11_turns_cv"
+  },
+  {
+   "id": "13.2",
+   "dir": "more_13_threads",
+   "file": "2_dining",
+   "item": "22_dining"
+  },
+  {
+   "id": "13.3",
+   "dir": "more_13_threads",
+   "file": "3_banker",
+   "item": "12_banker"
+  },
+  {
+   "id": "14.1",
+   "dir": "more_14_schedsim",
+   "file": "1_sim_fcfs",
+   "item": "13_fcfs"
+  },
+  {
+   "id": "14.2",
+   "dir": "more_14_schedsim",
+   "file": "2_sim_rr",
+   "item": "13_rr"
+  },
+  {
+   "id": "15.1",
+   "dir": "more_15_paging",
+   "file": "1_translate",
+   "item": "14_paging"
+  },
+  {
+   "id": "15.2",
+   "dir": "more_15_paging",
+   "file": "2_clock",
+   "item": "10_clock"
+  },
+  {
+   "id": "15.3",
+   "dir": "more_15_paging",
+   "file": "3_fifo_lru",
+   "item": "10_fifo_lru"
+  },
+  {
+   "id": "16.1",
+   "dir": "more_16_fd",
+   "file": "1_balloc",
+   "item": "17_balloc"
+  },
+  {
+   "id": "16.2",
+   "dir": "more_16_fd",
+   "file": "2_fd",
+   "item": "29_fd"
+  },
+  {
+   "id": "16.3",
+   "dir": "more_16_fd",
+   "file": "3_lseek",
+   "item": "29_lseek"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="262" viewBox="0 0 700 262" font-family="Segoe UI, Open Sans, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect width="700" height="262" fill="#ffffff"/>
+  <text x="85" y="26" text-anchor="middle" font-size="17" font-weight="700">CPU side</text>
+  <text x="85" y="47" text-anchor="middle" font-size="15">virtual memory:</text>
+  <text x="85" y="66" text-anchor="middle" font-size="15">what the program sees</text>
+  <text x="615" y="26" text-anchor="middle" font-size="17" font-weight="700">Memory side</text>
+  <text x="615" y="47" text-anchor="middle" font-size="15">physical memory</text>
+  <circle cx="85" cy="125" r="38" fill="#6fa8ff" stroke="#000" stroke-width="3"/>
+  <text x="85" y="131" text-anchor="middle" font-size="18">CPU</text>
+  <rect x="290" y="97" width="120" height="56" fill="#ffffff" stroke="#000" stroke-width="3"/>
+  <text x="350" y="131" text-anchor="middle" font-size="18">MMU</text>
+  <rect x="555" y="97" width="120" height="56" fill="#e6e6e6" stroke="#000" stroke-width="3"/>
+  <text x="615" y="131" text-anchor="middle" font-size="18">Memory</text>
+  <line x1="123" y1="125" x2="284" y2="125" stroke="#000" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="205" y="112" text-anchor="middle" font-size="15">virtual addresses</text>
+  <line x1="410" y1="125" x2="549" y2="125" stroke="#000" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="481" y="112" text-anchor="middle" font-size="15">physical addresses</text>
+  <path d="M 100 160 C 180 238, 525 238, 603 159" fill="none" stroke="#000" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="350" y="252" text-anchor="middle" font-size="15">untranslated read or write</text>
+</svg>
